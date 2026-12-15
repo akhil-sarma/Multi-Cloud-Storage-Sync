@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Multi-Cloud Storage Synchronization</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Multi-Cloud Storage Synchronization</h1>
+        <p>Manage your files across multiple cloud platforms</p>
+    </header>
+
+    <main>
+
+        <section class="upload-box">
+
+            <h2>Upload Your File</h2>
+
+            <form action="/upload"
+                  method="POST"
+                  enctype="multipart/form-data">
+
+                <input type="file" name="file" required>
+
+                <br><br>
+
+                <button type="submit">Upload File</button>
+
+            </form>
+
+        </section>
+
+
+        <section class="cloud-box">
+
+            <h2>Cloud Storage Status</h2>
+
+            <p>
+                Microsoft Azure Blob Storage:
+                <strong>{{ azure_status }}</strong>
+            </p>
+
+            <p>
+                Google Cloud Storage:
+                <strong>{{ gcs_status }}</strong>
+            </p>
+
+        </section>
+
+
+        <section class="cloud-box">
+
+            <h2>Uploaded Files</h2>
+
+            {% if files %}
+
+                {% for file in files %}
+                    <p>📄 {{ file }}</p>
+                {% endfor %}
+
+            {% else %}
+
+                <p>No files uploaded yet.</p>
+
+            {% endif %}
+
+        </section>
+
+    </main>
+
+</body>
+</html>

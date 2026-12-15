@@ -1,0 +1,100 @@
+
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+/* Header */
+header {
+    background-color: #173b67;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Main sections */
+.upload-box,
+.cloud-box {
+    background-color: white;
+    margin: 30px auto;
+    padding: 30px;
+    width: 80%;
+    max-width: 850px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Section headings */
+h2 {
+    color: #173b67;
+    margin-bottom: 20px;
+}
+
+/* File input */
+input[type="file"] {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+/* Upload button */
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Cloud status */
+.cloud-box p {
+    padding: 12px;
+    margin: 8px 0;
+    background-color: #f8fafc;
+    border-radius: 6px;
+}
+
+/* Uploaded files */
+.uploaded-file {
+    padding: 12px;
+    margin: 8px 0;
+    background-color: #f8fafc;
+    border-radius: 6px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .upload-box,
+    .cloud-box {
+        width: 92%;
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+}
